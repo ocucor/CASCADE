@@ -35,6 +35,15 @@ If you already use GDPatch, download `CASCADE-vX.Y-mod-only.zip` instead, or:
    `CICADAMATA\GDPatch\mods\qol\gdpatch_mod.toml`.
 3. Start the game. `Options > MODS` lists QOL.
 
+### Linux (Proton / Wine)
+
+On Linux the game runs through Proton (Windows build) or Wine. The mod does not load until the override is set because Proton and Wine load their own build-in 'winmm' and ignore the loader's 'winmm.dll'
+
+1. Follow [Install](#install) or [Manual install](#manual-install)
+2. In Steam , set the game's Launch Options to :
+   WINEDLLOVERRIDES="winmm=n,b" %command%
+3. Start the game. 'Options > MODS' list QOL
+
 ## Settings
 
 Everything lives under `Options > MODS`. Every installed mod that supports it gets its own
